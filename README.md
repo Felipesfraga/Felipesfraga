@@ -8,13 +8,13 @@
 
 ## 🛠️ Tecnologias e ferramentas
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-em%20estudo-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
 ## 🚀 Projetos em destaque
 
 ### 🐍 [FoodPredict AI](https://github.com/Felipesfraga/foodpredict-ai) — em desenvolvimento
 
-Projeto pessoal em **Python** para registro e análise de pedidos de restaurantes, com objetivo de evoluir para previsão de demanda utilizando IA. O desenvolvimento acompanha meu aprendizado: validação de dados, estruturas de repetição, cálculos básicos e modularização. **Próximos passos planejados:** integração com MySQL e implementação de recursos de previsão.
+Sistema modular em **Python** integrado ao **MySQL** para registro persistente, validação e análise estatística e temporal de pedidos diários de restaurantes, preparando uma base histórica confiável para futuras previsões de demanda. Implementa boas práticas como consultas parametrizadas (proteção contra SQL Injection), controle transacional (`commit`/`rollback`), tratamento de exceções SQL e análise de variação entre dias consecutivos com detecção de lacunas. **Próximos passos planejados:** consumo de APIs REST, ampliação da base histórica e implementação de modelos de Machine Learning.
 
 ### 💾 [Formulário de cadastro pessoal com LocalStorage](https://github.com/Felipesfraga/Formulario_de_cadastro_pessoal_com_LocalStorage_Desenvolvimento_Web)
 
